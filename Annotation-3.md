@@ -2,7 +2,7 @@
 
 > _Throughout this decade, a series of formal and informal discussions and deliberations concerning transparency took place in political science conferences, committees, journal symposia, and online forums, resulting in various reports and recommendations._
 
-For a concise yet illuminating history of the DA-RT movement, see [Golder and Golder 2016](http://comparativenewsletter.com/files/archived_newsletters/newsletter_spring2016.pdf), especially the section entitled "A Brief History of DA-RT" (2--5). Additional online resources can be found in the[ DA-RT section](https://politicalsciencenow.com/category/da-rt/) of APSA's *Political Science Now* website.
+For a concise yet illuminating history of the DA-RT movement, see [Golder and Golder 2016](http://comparativenewsletter.com/files/archived_newsletters/newsletter_spring2016.pdf), especially the section entitled "A Brief History of DA-RT" (2–5). Additional online resources can be found in the[ DA-RT section](https://politicalsciencenow.com/category/da-rt/) of APSA's *Political Science Now* website.
 ***
 
 ### Go to Annotation:
