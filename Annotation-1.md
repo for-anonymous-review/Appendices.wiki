@@ -6,14 +6,9 @@ Arthur Lupia and Colin Elman [(2014, 22)](https://doi.org/10.1017/S1049096513001
 
 > Second, openness is beneficial for scholars outside the immediate community in which the research is located. Political science is a methodologically diverse discipline, and we are sometimes unable to appreciate how other social scientists generate their conclusions. Mathematical modelers, for example, often know very little about how cases are selected in participant observation studies--and many people who seek meaning in texts have a limited understanding of how other social scientists try to seek meaning from surveys or computer simulations of war. Higher standards of data access and research transparency will make cross-border understanding more attainable. &nbsp;  
 
-> Other audiences are not focally involved in research. Instead, they want to use research claims as the basis of action. Teachers, for example, want to use the claims for pedagogical purposes. Whether demonstrating substantive arguments about aspects of the social world, or training students to use research techniques, teaching is substantially improved by the availability of exemplary scholarship, with its data and reasoning on display.&nbsp;  
+> Other audiences are not focally involved in research. Instead, they want to use research claims as the basis of action. Teachers, for example, want to use the claims for pedagogical purposes. Whether demonstrating substantive arguments about aspects of the social world, or training students to use research techniques, teaching is substantially improved by the availability of exemplary scholarship, with its data and reasoning on display. &nbsp;  
 
-> Public and private sector decision makers comprise another audience. Their main interest is in using knowledge claims to improve the effectiveness and efficiency of valuable endeavors. Greater openness gives such audiences increased opportunities to understand how the claims relate to their aspirations. As Lupia (2014) notes, many decision makers value information whose veracity they can readily defend in politicized contexts. These decision makers find claims whose origins are available and accessible more valuable informational currency than claims whose foundations are hidden.&nbsp;  
-> > 
-
-
-
-
+> Public and private sector decision makers comprise another audience. Their main interest is in using knowledge claims to improve the effectiveness and efficiency of valuable endeavors. Greater openness gives such audiences increased opportunities to understand how the claims relate to their aspirations. As Lupia (2014) notes, many decision makers value information whose veracity they can readily defend in politicized contexts. These decision makers find claims whose origins are available and accessible more valuable informational currency than claims whose foundations are hidden.
 ***
 
 ### Go to Annotation:
